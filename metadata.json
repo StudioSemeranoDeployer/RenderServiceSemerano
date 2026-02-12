@@ -1,0 +1,7 @@
+{
+  "name": "StudioSemerano Render Service",
+  "description": "A premium architectural AI tool for editing renders and animating architectural stills using Gemini 2.5 and Veo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
